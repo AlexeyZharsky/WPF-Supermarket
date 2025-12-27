@@ -1,0 +1,219 @@
+<Window x:Class="Supermarket.MVVM.Views.ProductDetailWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:converters="clr-namespace:Supermarket.MVVM.Converters"
+        mc:Ignorable="d"
+        Title="Карточка товара"
+        Height="750"
+        Width="520"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F5F5">
+    <Window.Resources>
+        <converters:ImagePathConverter x:Key="ImagePathConverter"/>
+        
+        <SolidColorBrush x:Key="AccentColor" Color="#1B5E20"/>
+        <SolidColorBrush x:Key="AccentColorHover" Color="#2E7D32"/>
+        <SolidColorBrush x:Key="CardBackground" Color="#FFFFFF"/>
+        <SolidColorBrush x:Key="BorderColor" Color="#E0E0E0"/>
+        <SolidColorBrush x:Key="TextPrimary" Color="#212121"/>
+        <SolidColorBrush x:Key="TextSecondary" Color="#757575"/>
+        
+        <Style x:Key="PrimaryButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="{StaticResource AccentColor}"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="16,10"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="{StaticResource AccentColorHover}"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+        
+        <Style x:Key="SecondaryButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Foreground" Value="{StaticResource AccentColor}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="BorderBrush" Value="{StaticResource AccentColor}"/>
+            <Setter Property="Padding" Value="14,8"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="{StaticResource AccentColor}"/>
+                    <Setter Property="Foreground" Value="White"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Window.Resources>
+    
+    <Grid Margin="24">
+        <Border Background="{StaticResource CardBackground}"
+                BorderBrush="{StaticResource BorderColor}"
+                BorderThickness="1"
+                Padding="32">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <!-- Изображение товара -->
+                <Border Grid.Row="0"
+                        Background="#FAFAFA"
+                        BorderBrush="{StaticResource BorderColor}"
+                        BorderThickness="1"
+                        Padding="16"
+                        Margin="0,0,0,24"
+                        HorizontalAlignment="Center">
+                    <Image Width="320"
+                           Height="320"
+                           Stretch="Uniform"
+                           Source="{Binding Product.ImagePath, Converter={StaticResource ImagePathConverter}}"/>
+                </Border>
+
+                <!-- Информация о товаре -->
+                <ScrollViewer Grid.Row="1" 
+                              VerticalScrollBarVisibility="Auto"
+                              Margin="0,0,0,24">
+                    <StackPanel>
+                        <TextBlock Text="Название"
+                                   Foreground="{StaticResource TextSecondary}"
+                                   FontSize="12"
+                                   Margin="0,0,0,6"/>
+                        <TextBox x:Name="ProductNameTextBox"
+                                 Height="40"
+                                 Padding="12,10"
+                                 BorderBrush="{StaticResource BorderColor}"
+                                 BorderThickness="1"
+                                 FontSize="14"
+                                 Text="{Binding ProductName, UpdateSourceTrigger=PropertyChanged}"
+                                 IsReadOnly="{Binding IsReadOnly}"
+                                 Margin="0,0,0,20"/>
+
+                        <TextBlock Text="Категория"
+                                   Foreground="{StaticResource TextSecondary}"
+                                   FontSize="12"
+                                   Margin="0,0,0,6"/>
+                        <ComboBox x:Name="CategoryComboBox"
+                                  Height="40"
+                                  Padding="8,8"
+                                  BorderBrush="{StaticResource BorderColor}"
+                                  BorderThickness="1"
+                                  ItemsSource="{Binding Categories}"
+                                  DisplayMemberPath="Name"
+                                  SelectedItem="{Binding SelectedCategory}"
+                                  IsEnabled="{Binding IsAdmin}"
+                                  Margin="0,0,0,20"/>
+
+                        <TextBlock Text="Цена"
+                                   Foreground="{StaticResource TextSecondary}"
+                                   FontSize="12"
+                                   Margin="0,0,0,6"/>
+                        <TextBox x:Name="PriceTextBox"
+                                 Height="40"
+                                 Padding="12,10"
+                                 BorderBrush="{StaticResource BorderColor}"
+                                 BorderThickness="1"
+                                 FontSize="14"
+                                 Text="{Binding Price, UpdateSourceTrigger=PropertyChanged}"
+                                 IsReadOnly="{Binding IsReadOnly}"
+                                 Margin="0,0,0,20"/>
+
+                        <TextBlock Text="Количество на складе"
+                                   Foreground="{StaticResource TextSecondary}"
+                                   FontSize="12"
+                                   Margin="0,0,0,6"/>
+                        <TextBox x:Name="StockQtyTextBox"
+                                 Height="40"
+                                 Padding="12,10"
+                                 BorderBrush="{StaticResource BorderColor}"
+                                 BorderThickness="1"
+                                 FontSize="14"
+                                 Text="{Binding StockQty, UpdateSourceTrigger=PropertyChanged}"
+                                 IsReadOnly="{Binding IsReadOnly}"
+                                 Margin="0,0,0,20"/>
+
+                        <TextBlock Text="Краткое описание"
+                                   Foreground="{StaticResource TextSecondary}"
+                                   FontSize="12"
+                                   Margin="0,0,0,6"/>
+                        <TextBox x:Name="DescriptionTextBox"
+                                 Height="100"
+                                 Padding="12,10"
+                                 BorderBrush="{StaticResource BorderColor}"
+                                 BorderThickness="1"
+                                 FontSize="14"
+                                 Text="{Binding Description, UpdateSourceTrigger=PropertyChanged}"
+                                 IsReadOnly="{Binding IsReadOnly}"
+                                 TextWrapping="Wrap"
+                                 AcceptsReturn="True"
+                                 Margin="0,0,0,20"/>
+
+                        <TextBlock Text="Имя файла картинки"
+                                   Foreground="{StaticResource TextSecondary}"
+                                   FontSize="12"
+                                   Margin="0,0,0,6"/>
+                        <TextBox x:Name="ImagePathTextBox"
+                                 Height="40"
+                                 Padding="12,10"
+                                 BorderBrush="{StaticResource BorderColor}"
+                                 BorderThickness="1"
+                                 FontSize="14"
+                                 Text="{Binding ImagePath, UpdateSourceTrigger=PropertyChanged}"
+                                 IsReadOnly="{Binding IsReadOnly}"
+                                 Margin="0,0,0,0"/>
+                    </StackPanel>
+                </ScrollViewer>
+
+                <!-- Кнопки -->
+                <Border Grid.Row="2"
+                        BorderBrush="{StaticResource BorderColor}"
+                        BorderThickness="0,1,0,0"
+                        Padding="0,20,0,0">
+                    <StackPanel Orientation="Horizontal" 
+                                HorizontalAlignment="Right">
+                        <Button x:Name="FavoriteButton"
+                                Content="{Binding FavoriteButtonText}"
+                                Style="{StaticResource SecondaryButtonStyle}"
+                                Margin="0,0,8,0"
+                                Command="{Binding FavoriteCommand}"/>
+                        <Button x:Name="SaveButton"
+                                Content="Сохранить"
+                                Style="{StaticResource PrimaryButtonStyle}"
+                                Margin="0,0,8,0"
+                                Visibility="{Binding SaveButtonVisibility}"
+                                Command="{Binding SaveCommand}"/>
+                        <Button x:Name="DeleteButton"
+                                Content="Удалить"
+                                Background="Transparent"
+                                Foreground="#D32F2F"
+                                BorderThickness="1"
+                                BorderBrush="#D32F2F"
+                                Padding="14,8"
+                                FontSize="14"
+                                Cursor="Hand"
+                                Visibility="{Binding DeleteButtonVisibility}"
+                                Command="{Binding DeleteCommand}">
+                            <Button.Style>
+                                <Style TargetType="Button">
+                                    <Style.Triggers>
+                                        <Trigger Property="IsMouseOver" Value="True">
+                                            <Setter Property="Background" Value="#FFEBEE"/>
+                                        </Trigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </Button.Style>
+                        </Button>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

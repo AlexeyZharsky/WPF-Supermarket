@@ -1,0 +1,296 @@
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Supermarket.exe
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Supermarket.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\appsettings.json
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Supermarket.deps.json
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Supermarket.runtimeconfig.json
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Supermarket.pdb
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Humanizer.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.csproj.AssemblyReference.cache
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\LoginWindow.baml
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\MainWindow.baml
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\RegistrationWindow.baml
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\LoginWindow.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\MainWindow.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\RegistrationWindow.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\App.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket_MarkupCompile.cache
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.g.resources
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.GeneratedMSBuildEditorConfig.editorconfig
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.AssemblyInfoInputs.cache
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.AssemblyInfo.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.csproj.CoreCompileInputs.cache
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermar.2B1DEBD3.Up2Date
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\refint\Supermarket.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.pdb
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.genruntimeconfig.cache
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\ref\Supermarket.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket_MarkupCompile.lref
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\ProductDetailWindow.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\ProductDetailWindow.baml
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\OrdersHistoryWindow.baml
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\FavoritesWindow.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\OrdersHistoryWindow.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\FavoritesWindow.baml
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\AddressInputDialog.baml
+C:\ЛАБЫ\10.ООП КУРСАЧ\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\AddressInputDialog.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.csproj.AssemblyReference.cache
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\AddressInputDialog.baml
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\LoginWindow.baml
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\OrdersHistoryWindow.baml
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\RegistrationWindow.baml
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\AddressInputDialog.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\FavoritesWindow.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\LoginWindow.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\MainWindow.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\OrdersHistoryWindow.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\ProductDetailWindow.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\RegistrationWindow.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\App.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket_MarkupCompile.cache
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket_MarkupCompile.lref
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\refint\Supermarket.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.pdb
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Supermarket.exe
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\appsettings.json
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Supermarket.deps.json
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Supermarket.runtimeconfig.json
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Supermarket.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Supermarket.pdb
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Humanizer.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\FavoritesWindow.baml
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\MainWindow.baml
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\MVVM\Views\ProductDetailWindow.baml
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.g.resources
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.GeneratedMSBuildEditorConfig.editorconfig
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.AssemblyInfoInputs.cache
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.AssemblyInfo.cs
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.csproj.CoreCompileInputs.cache
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermar.2B1DEBD3.Up2Date
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\Supermarket.genruntimeconfig.cache
+C:\ЛАБЫ\10.ООП КУРСАЧ\бэкап 3\Supermarket\Supermarket\obj\Debug\net8.0-windows\ref\Supermarket.dll

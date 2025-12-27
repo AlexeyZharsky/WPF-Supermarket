@@ -1,0 +1,521 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\viewmodels\\addressinputdialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\viewmodels\\addressinputdialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\views\\addressinputdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\views\\addressinputdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\views\\addressinputdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\views\\addressinputdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|c:\\\u043B\u0430\u0431\u044B\\10.\u043E\u043E\u043F \u043A\u0443\u0440\u0441\u0430\u0447\\supermarket\\supermarket\\mvvm\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\viewmodels\\productdetailwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\viewmodels\\productdetailwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\models\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\models\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\converters\\imagepathconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\converters\\imagepathconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\viewmodels\\registrationwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\viewmodels\\registrationwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\viewmodels\\favoriteswindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\viewmodels\\favoriteswindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\viewmodels\\ordershistorywindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\viewmodels\\ordershistorywindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\viewmodels\\loginwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\viewmodels\\loginwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\viewmodels\\cartitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\viewmodels\\cartitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\models\\orderstatushistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\models\\orderstatushistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\models\\favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\models\\favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\views\\registrationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\views\\registrationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\mvvm\\views\\favoriteswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\mvvm\\views\\favoriteswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\supermarket\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A036B336-4916-4780-955D-70CD1F81E9EF}|Supermarket\\Supermarket.csproj|solutionrelative:supermarket\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddressInputDialog.xaml.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Views\\AddressInputDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Views\\AddressInputDialog.xaml.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Views\\AddressInputDialog.xaml.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\Views\\AddressInputDialog.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T11:37:53.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\MainWindowViewModel.cs*",
+              "RelativeToolTip": "Supermarket\\MVVM\\ViewModels\\MainWindowViewModel.cs*",
+              "ViewState": "AQIAAOoAAAAAAAAAAAAAAO8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:17:29.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\Models\\AppDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAHoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T08:12:22.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddressInputDialogViewModel.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\AddressInputDialogViewModel.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\ViewModels\\AddressInputDialogViewModel.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\AddressInputDialogViewModel.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\ViewModels\\AddressInputDialogViewModel.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAwBcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T09:26:45.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddressInputDialog.xaml",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Views\\AddressInputDialog.xaml",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Views\\AddressInputDialog.xaml",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Views\\AddressInputDialog.xaml",
+              "RelativeToolTip": "Supermarket\\MVVM\\Views\\AddressInputDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-03T21:35:17.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADQAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T08:39:14.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Models\\OrderStatus.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\OrderStatus.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\Models\\OrderStatus.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T08:14:56.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "Supermarket\\MVVM\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-30T08:39:17.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Models\\Category.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\Category.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\Models\\Category.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T08:13:41.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Models\\Product.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\Product.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\Models\\Product.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAqwDAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T08:15:46.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Favorite.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\Favorite.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Models\\Favorite.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\Favorite.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\Models\\Favorite.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAuwB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T08:14:16.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Supermarket\\App.xaml.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\App.xaml.cs",
+              "RelativeToolTip": "Supermarket\\App.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAIBJwBYAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T08:47:09.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "OrderStatusHistory.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\OrderStatusHistory.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Models\\OrderStatusHistory.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\OrderStatusHistory.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\Models\\OrderStatusHistory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T08:15:26.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\App.xaml",
+              "RelativeDocumentMoniker": "Supermarket\\App.xaml",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\App.xaml",
+              "RelativeToolTip": "Supermarket\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-30T09:06:23.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductDetailWindowViewModel.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\ProductDetailWindowViewModel.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\ViewModels\\ProductDetailWindowViewModel.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\ProductDetailWindowViewModel.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\ViewModels\\ProductDetailWindowViewModel.cs",
+              "ViewState": "AQIAAJcAAAAAAAAAAAAQwJ8AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T09:30:05.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ImagePathConverter.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Converters\\ImagePathConverter.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Converters\\ImagePathConverter.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Converters\\ImagePathConverter.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\Converters\\ImagePathConverter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T09:35:29.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginWindowViewModel.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\LoginWindowViewModel.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\ViewModels\\LoginWindowViewModel.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\LoginWindowViewModel.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\ViewModels\\LoginWindowViewModel.cs",
+              "ViewState": "AQIAAEEAAAAAAAAAAAAswEcAAABqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T10:07:09.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Views\\LoginWindow.xaml",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "Supermarket\\MVVM\\Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-21T07:45:10.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FavoritesWindow.xaml",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Views\\FavoritesWindow.xaml",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Views\\FavoritesWindow.xaml",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Views\\FavoritesWindow.xaml",
+              "RelativeToolTip": "Supermarket\\MVVM\\Views\\FavoritesWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-05T09:12:46.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RegistrationWindow.xaml",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Views\\RegistrationWindow.xaml",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Views\\RegistrationWindow.xaml",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Views\\RegistrationWindow.xaml",
+              "RelativeToolTip": "Supermarket\\MVVM\\Views\\RegistrationWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-21T07:44:52.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Models\\CartItem.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\CartItem.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\Models\\CartItem.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAqwB8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T22:27:48.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FavoritesWindowViewModel.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\FavoritesWindowViewModel.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\ViewModels\\FavoritesWindowViewModel.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\FavoritesWindowViewModel.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\ViewModels\\FavoritesWindowViewModel.cs",
+              "ViewState": "AQIAAEwAAAAAAAAAAADwv1MAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T10:28:17.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\ViewModels\\RelayCommand.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\RelayCommand.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\ViewModels\\RelayCommand.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T09:31:48.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegistrationWindowViewModel.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\RegistrationWindowViewModel.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\ViewModels\\RegistrationWindowViewModel.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\RegistrationWindowViewModel.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\ViewModels\\RegistrationWindowViewModel.cs",
+              "ViewState": "AQIAAFsAAAAAAAAAAAAwwEsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T22:53:20.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CartItemViewModel.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\CartItemViewModel.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\ViewModels\\CartItemViewModel.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\CartItemViewModel.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\ViewModels\\CartItemViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T22:13:45.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T09:27:27.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrdersHistoryWindowViewModel.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\OrdersHistoryWindowViewModel.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\ViewModels\\OrdersHistoryWindowViewModel.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\ViewModels\\OrdersHistoryWindowViewModel.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\ViewModels\\OrdersHistoryWindowViewModel.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwCgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T10:29:47.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Models\\Order.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\Order.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\Models\\Order.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAA+wCYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T08:14:45.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Models\\User.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\User.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\Models\\User.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAqwCwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T08:16:13.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "Supermarket\\MVVM\\Models\\Role.cs",
+              "ToolTip": "C:\\\u041B\u0410\u0411\u042B\\10.\u041E\u041E\u041F \u041A\u0423\u0420\u0421\u0410\u0427\\Supermarket\\Supermarket\\MVVM\\Models\\Role.cs",
+              "RelativeToolTip": "Supermarket\\MVVM\\Models\\Role.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T08:16:05.001Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 362,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
